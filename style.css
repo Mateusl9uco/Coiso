@@ -1,0 +1,25 @@
+#posmap-panel {
+  margin: 12px 0;
+  padding: 10px;
+  border-radius: 10px;
+  background: #1e1e1e;
+  color: #ddd;
+  font-size: 13px;
+}
+.pm-tabs, .pm-foot { display: flex; gap: 6px; margin-bottom: 8px; }
+.pm-foot { margin: 8px 0 0; justify-content: flex-end; }
+.pm-tabs button.active { background: #3a4f3a; }
+.pm-view {
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #222;
+  cursor: grab;
+  touch-action: none;
+}
+.pm-view svg { width: 100%; height: 100%; }
+.pm-title { font-weight: 600; margin-bottom: 6px; }
+.pm-cards { margin-top: 8px; display: grid; gap: 6px; }
+.pm-card { padding: 6px 8px; border-radius: 6px; background: #2a2a2a; }
+.pm-card.cur { outline: 1px solid #9f9; }
