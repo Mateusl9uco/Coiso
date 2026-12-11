@@ -1,0 +1,34 @@
+<div class="posmap-settings inline-drawer">
+  <div class="inline-drawer-toggle inline-drawer-header">
+    <b>Posmap</b>
+    <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+  </div>
+  <div class="inline-drawer-content">
+
+    <label class="checkbox_label">
+      <input type="checkbox" data-setting="enabled">
+      <span>Enable Posmap</span>
+    </label>
+
+    <label class="checkbox_label">
+      <input type="checkbox" data-setting="autoGenerate">
+      <span>Generate a floor plan automatically in new chats</span>
+    </label>
+
+    <label class="posmap-field">
+      <span>Grid size per room: <b data-setting-label="gridSize"></b></span>
+      <input type="range" min="6" max="16" step="1" data-setting="gridSize">
+    </label>
+
+    <label class="posmap-field">
+      <span>Max rooms: <b data-setting-label="maxRooms"></b></span>
+      <input type="range" min="3" max="8" step="1" data-setting="maxRooms">
+    </label>
+
+    <label class="posmap-field">
+      <span>Accent color</span>
+      <input type="color" data-setting="accent">
+    </label>
+
+  </div>
+</div>
